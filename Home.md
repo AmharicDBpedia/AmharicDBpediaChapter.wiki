@@ -1,1 +1,1 @@
-Welcome to the AmharicDBpedia wiki!
+Welcome to the AmharicDBpedia wiki![Google](www.google.com)
