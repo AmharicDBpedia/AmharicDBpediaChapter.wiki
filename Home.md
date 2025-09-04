@@ -33,8 +33,6 @@ The aim of this wiki is to:
 ---
 
 ## Main Sections
-- [[Purpose of the Document]]
-- [[Overview of the Amharic DBpedia Initiative]]
 
 **Wikipedia Template and Pages**
 - [[Creating a Wikipedia account]]
