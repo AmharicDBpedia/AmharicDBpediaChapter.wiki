@@ -1,7 +1,5 @@
 > Last updated: 2025-09-04
 
-# 2.2. Creating Templates in Wikipedia
-
 Templates are reusable structures in Wikipedia, most commonly used for infoboxes. They help standardize the presentation of information across multiple pages (e.g., books, people, countries).
 
 ## To create a new template:
@@ -17,7 +15,7 @@ Templates are reusable structures in Wikipedia, most commonly used for infoboxes
    `https://am.wikipedia.org/wiki/መለጠፊያ:የዩኒቨርሲቲ_መረጃ`
 
 3. If the template does not exist, you’ll see a blank editor.  
-   ![Screenshot 1](images/wikipedia_template_creation_1.png)
+   ![Screenshot 1](../images/wikipedia_template_creation_1.png)
 
 4. **Add template code** using **wikitext markup**.  
    A simple infobox template might look like this:
@@ -94,7 +92,7 @@ Templates are reusable structures in Wikipedia, most commonly used for infoboxes
 |}
 </pre>
 
-![Screenshot 2](images/wikipedia_template_creation_2.png)
+![Screenshot 2](../images/wikipedia_template_creation_2.png)
 
 5. **Add a short edit summary** (e.g., “University template created”) and click **Publish changes**.  
-   ![Screenshot 3](images/wikipedia_template_creation_3.png)
+   ![Screenshot 3](../images/wikipedia_template_creation_3.png)
