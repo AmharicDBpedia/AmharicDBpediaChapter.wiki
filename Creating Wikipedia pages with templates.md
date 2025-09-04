@@ -37,5 +37,5 @@ Once a template is ready, you can use it inside a Wikipedia page to provide stru
    Below the template, you can add descriptive text to expand the article.
 
 5. **Save the page** with a short edit summary.  
-   ![Page Creation Step 3](https://github.com/AmharicDBpedia/AmharicDBpedia/blob/main/images/wikipedia_page_creation_3.png)
+   ![Page Creation Step 3](https://github.com/AmharicDBpedia/AmharicDBpedia/blob/main/images/wikipedia_template_creation_3.png)
 
