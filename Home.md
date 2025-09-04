@@ -33,15 +33,15 @@ The aim of this wiki is to:
 - [[Summary of created mapping]] -->
 
 **DBpedia Extraction Framework**
-- [[Prerequisites (Extraction Framework)|Prerequisites]]
-- [[Installation (Extraction Framework)|Installation]]
+- [[Prerequisites (Extraction Framework)]]
+- [[Installation (Extraction Framework)]]
 - [[Preparing the dumps]]
-- [[Configuration (Extraction Framework)|Configuration]]
+- [[Configuration (Extraction Framework)]]
 - [[Running the extractions]]
 
 **Mapping Statistics Generation**
-- [[Prerequisites (Statistics)|Prerequisites]]
-- [[Project setup (Statistics)|Project setup]]
+- [[Prerequisites (Statistics)]]
+- [[Project setup (Statistics)]]
 - [[Running statistics generation]]
 
 **Querying the Data**
