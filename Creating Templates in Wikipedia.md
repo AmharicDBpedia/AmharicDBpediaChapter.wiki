@@ -15,7 +15,7 @@ Templates are reusable structures in Wikipedia, most commonly used for infoboxes
    `https://am.wikipedia.org/wiki/መለጠፊያ:የዩኒቨርሲቲ_መረጃ`
 
 3. If the template does not exist, you’ll see a blank editor.  
-   ![wikipedia_template_creation_2](.https://github.com/AmharicDBpedia/AmharicDBpedia/blob/main/images/wikipedia_template_creation_2.png)
+   ![wikipedia_template_creation_1](https://github.com/AmharicDBpedia/AmharicDBpedia/blob/main/images/wikipedia_template_creation_1.png)
 
 4. **Add template code** using **wikitext markup**.  
    A simple infobox template might look like this:
