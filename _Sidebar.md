@@ -18,10 +18,10 @@
 
 - **DBpedia Extraction Framework**
   - [[DBpedia Extraction Framework Overview]]
-  - [[Prerequisites - Extraction Framework]]
+  - [[Prerequisites (Extraction Framework)]]
   - [[Installation (Extraction Framework)]]
   - [[Preparing the dumps]]
-  - [[Configuration (Extraction Framework)|Configuration]]
+  - [[Configuration (Extraction Framework)]]
   - [[Running the extractions]]
   - [[Key notes on mapping usage]]
 
