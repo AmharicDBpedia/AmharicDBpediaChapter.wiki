@@ -1,5 +1,4 @@
 - **Amharic DBpedia Wiki**
-  - [[Home]]
   - [[Overview]]
   - [[Purpose of the Document]]
   - [[Overview of the Amharic DBpedia Initiative]]
