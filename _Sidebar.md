@@ -26,9 +26,9 @@
   - [[Running the extractions]]
 
 - **Mapping Statistics Generation**
-  <!-- - [[Prerequisites (Statistics)|Prerequisites]]
-  - [[Project setup (Statistics)|Project setup]]
-  - [[Running statistics generation]] -->
+  - [[Prerequisites (Statistics)]]
+  - [[Project setup (Statistics)]]
+  - [[Running statistics generation]]
 
 - **Querying the Data**
   <!-- - [[Why Apache Jena Fuseki]]

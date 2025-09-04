@@ -1,12 +1,25 @@
-# Running statistics generation
-
 > Last updated: 2025-09-04
 
-## Overview
-Briefly explain the purpose of **Running statistics generation** and how it fits the Amharic DBpedia initiative.
+### Generate Statistics
 
-## Steps / Details
-- [ ] Add your content here.
+From inside the server directory:
 
-## See also
-- [[Home]]
+```bash
+../run stats
+
+```
+
+This will:
+- Parse the dump files
+- Analyze templates and properties
+- Generate stats in: extraction-framework/server/src/main/statistics/mappingstats_am.txt 
+
+### Run the Server
+
+Optionally, you can view results via the web interface:
+
+```bash
+../run server
+
+```
+Then open: http://localhost:9999/server 
