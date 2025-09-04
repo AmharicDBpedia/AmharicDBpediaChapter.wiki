@@ -45,10 +45,10 @@ The aim of this wiki is to:
 - [[Running statistics generation]]
 
 **Querying the Data**
-<!-- - [[Why Apache Jena Fuseki]]
-- [[Installation and setup (Fuseki)|Installation and setup]]
+- [[Why Apache Jena Fuseki]]
+- [[Installation and setup (Fuseki)]]
 - [[Loading RDF data into Fuseki]]
-- [[Example queries]]
+<!-- - [[Example queries]]
 - [[Notes and recommendations]] -->
 
 ---
