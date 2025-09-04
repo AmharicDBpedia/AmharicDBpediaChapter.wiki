@@ -23,7 +23,6 @@
   - [[Preparing the dumps]]
   - [[Configuration (Extraction Framework)]]
   - [[Running the extractions]]
-  - [[Key notes on mapping usage]]
 
 - **Mapping Statistics Generation**
   - [[Prerequisites (Statistics)|Prerequisites]]
