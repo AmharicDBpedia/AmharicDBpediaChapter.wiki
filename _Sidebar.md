@@ -18,7 +18,7 @@
 
 - **DBpedia Extraction Framework**
   - [[DBpedia Extraction Framework Overview]]
-  - [[Prerequisites (Extraction Framework)|Prerequisites]]
+  - [[Prerequisites - Extraction Framework]]
   - [[Installation (Extraction Framework)|Installation]]
   - [[Preparing the dumps]]
   - [[Configuration (Extraction Framework)|Configuration]]
