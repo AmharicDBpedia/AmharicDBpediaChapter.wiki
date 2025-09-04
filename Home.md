@@ -53,11 +53,17 @@ The aim of this wiki is to:
 
 ---
 
-## Authors
+## Author and Reviewers
 This documentation was prepared by:
 
 - **Andargachew Asfaw**
 
+This documentation was reviewed by:
+
+- **Prof. Dr. Ricardo Usbeck**
+- **Meti Bayissa**
+- **Hizkiel Alemayehu**
+- **Tilahun Abedissa**
 ---
 
 ## Related Resources
