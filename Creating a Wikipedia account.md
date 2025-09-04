@@ -1,8 +1,4 @@
-# Creating a Wikipedia account
-
 > Last updated: 2025-09-04
-
-## Creating a Wikipedia Account
 
 To contribute to Wikipedia—whether by editing pages, creating new templates, or adding structured content—you must first create a Wikipedia account. This account ensures that your edits are properly attributed and gives you access to advanced features, including template creation.
 
