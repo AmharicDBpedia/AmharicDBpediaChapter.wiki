@@ -1,5 +1,3 @@
-# Purpose of the Document
-
 > Last updated: 2025-09-04
 
 The purpose of this document is to provide a comprehensive guide for creating, mapping, and extracting structured data from Amharic Wikipedia using the DBpedia Extraction Framework. It is designed as a resource for contributors, mentors, and researchers who want to understand the end-to-end process—from building Wikipedia templates and mappings to generating statistics, running extractions, and querying the resulting knowledge graph.

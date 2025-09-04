@@ -1,5 +1,3 @@
-# Overview of the Amharic DBpedia Initiative
-
 > Last updated: 2025-09-04
 
 DBpedia is a community-driven project that extracts structured knowledge from Wikipedia and makes it available on the Semantic Web. It transforms unstructured content, such as infoboxes and templates, into machine-readable RDF triples that can be queried using SPARQL.
