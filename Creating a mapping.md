@@ -33,6 +33,7 @@ Mappings in DBpedia are written in a structured wiki format that links template 
 </pre>
 
    ![dbpedia_mapping_creation_2](https://github.com/AmharicDBpedia/AmharicDBpedia/blob/main/images/dbpedia_mapping_creation_2.png)
+
 4. **Save your changes** with a meaningful edit summary.
 
 5. The mapping will now be available for extraction when running the **DBpedia Extraction Framework**.
