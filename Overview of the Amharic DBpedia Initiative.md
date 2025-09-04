@@ -11,6 +11,3 @@ The Amharic DBpedia initiative aims to extend this effort to Amharic Wikipedia, 
     - Providing statistics and quality assessments to track progress.
     - Establishing query endpoints for accessing Amharic DBpedia.
 Through this effort, Amharic DBpedia contributes to the global vision of Linked Open Data while promoting the representation of African languages and knowledge in the digital knowledge ecosystem.
-
-## See also
-- [[Home]]
