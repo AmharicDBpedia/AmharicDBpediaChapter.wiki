@@ -17,6 +17,7 @@
   - [[Summary of created mapping]]
 
 - **DBpedia Extraction Framework**
+  - [[DBpedia Extraction Framework Overview]]
   - [[Prerequisites (Extraction Framework)|Prerequisites]]
   - [[Installation (Extraction Framework)|Installation]]
   - [[Preparing the dumps]]
